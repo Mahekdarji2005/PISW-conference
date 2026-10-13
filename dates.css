@@ -1,0 +1,477 @@
+/* Important Dates Page Styles */
+
+/* Hero Banner */
+.dates-hero {
+    background: linear-gradient(135deg, #f4fbf9 0%, #e0f2f1 100%);
+    padding: 50px 0 60px;
+    position: relative;
+    border-bottom: 1px solid rgba(14, 136, 128, 0.1);
+}
+
+.dates-hero-container {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    text-align: center;
+    max-width: 900px;
+    margin: 0 auto;
+}
+
+.dates-badge {
+    display: inline-flex;
+    align-items: center;
+    gap: 8px;
+    background: rgba(14, 136, 128, 0.12);
+    color: var(--primary-color);
+    font-weight: 700;
+    font-size: 0.85rem;
+    letter-spacing: 1px;
+    text-transform: uppercase;
+    padding: 6px 16px;
+    border-radius: 20px;
+    margin-bottom: 16px;
+}
+
+.dates-hero-title {
+    font-size: 2.5rem;
+    color: var(--primary-color);
+    margin-bottom: 14px;
+    font-weight: 700;
+}
+
+.dates-hero-desc {
+    font-size: 1.1rem;
+    color: var(--text-muted);
+    line-height: 1.7;
+    margin-bottom: 24px;
+}
+
+.breadcrumb {
+    font-size: 0.9rem;
+    color: var(--text-muted);
+    background-color: #ffffff;
+    display: inline-flex;
+    align-items: center;
+    gap: 8px;
+    padding: 8px 18px;
+    border-radius: 20px;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.05);
+}
+
+.breadcrumb a {
+    color: var(--primary-color);
+    font-weight: 600;
+    text-decoration: none;
+}
+
+.breadcrumb a:hover {
+    text-decoration: underline;
+}
+
+/* Main Section */
+.dates-section {
+    padding: 70px 0 90px;
+    background-color: #fafbfc;
+}
+
+.dates-wrapper {
+    max-width: 1050px;
+    margin: 0 auto;
+}
+
+/* Official Dates Table Card */
+.dates-table-card {
+    background: #ffffff;
+    border-radius: 16px;
+    box-shadow: 0 8px 30px rgba(0, 0, 0, 0.06);
+    border: 1px solid #eef2f5;
+    overflow: hidden;
+    margin-bottom: 0;
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.dates-table-card:hover {
+    box-shadow: 0 12px 40px rgba(14, 136, 128, 0.1);
+}
+
+.dates-card-header {
+    background: linear-gradient(135deg, var(--primary-color) 0%, #09645e 100%);
+    color: #ffffff;
+    padding: 24px 32px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 15px;
+}
+
+.dates-card-title {
+    font-size: 1.4rem;
+    font-weight: 700;
+    color: #ffffff;
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    margin: 0;
+}
+
+.dates-card-subtitle {
+    font-size: 0.9rem;
+    color: rgba(255, 255, 255, 0.85);
+    background: rgba(255, 255, 255, 0.15);
+    padding: 4px 12px;
+    border-radius: 20px;
+}
+
+/* Custom Table */
+.table-responsive {
+    width: 100%;
+    overflow-x: auto;
+}
+
+.dates-table {
+    width: 100%;
+    border-collapse: collapse;
+    text-align: left;
+}
+
+.dates-table thead th {
+    background-color: #f8fafc;
+    color: var(--text-dark);
+    font-size: 1rem;
+    font-weight: 700;
+    padding: 18px 32px;
+    text-transform: uppercase;
+    letter-spacing: 0.5px;
+    border-bottom: 2px solid #e2e8f0;
+}
+
+.dates-table thead th.text-right {
+    text-align: right;
+}
+
+.dates-table tbody tr {
+    border-bottom: 1px solid #edf2f7;
+    transition: background-color 0.25s ease;
+}
+
+.dates-table tbody tr:last-child {
+    border-bottom: none;
+}
+
+.dates-table tbody tr:hover {
+    background-color: #f4fbf9;
+}
+
+.dates-table tbody td {
+    padding: 22px 32px;
+    vertical-align: middle;
+}
+
+.activity-cell {
+    display: flex;
+    align-items: center;
+    gap: 16px;
+}
+
+.activity-icon-wrapper {
+    width: 44px;
+    height: 44px;
+    border-radius: 12px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 1.25rem;
+    background: #e0f2f1;
+    color: var(--primary-color);
+    flex-shrink: 0;
+}
+
+.activity-details {
+    display: flex;
+    flex-direction: column;
+}
+
+.activity-name {
+    font-size: 1.08rem;
+    font-weight: 600;
+    color: var(--text-dark);
+}
+
+.activity-hint {
+    font-size: 0.82rem;
+    color: var(--text-muted);
+    margin-top: 2px;
+}
+
+.date-cell {
+    text-align: right;
+}
+
+.date-pill {
+    display: inline-flex;
+    align-items: center;
+    gap: 8px;
+    background: #ffffff;
+    color: var(--text-dark);
+    font-weight: 700;
+    font-size: 1.05rem;
+    padding: 8px 18px;
+    border-radius: 8px;
+    border: 1.5px solid #d1fae5;
+    background: #ecfdf5;
+    box-shadow: 0 2px 6px rgba(0, 0, 0, 0.02);
+}
+
+.date-pill.highlight {
+    background: #e0f2f1;
+    border-color: var(--primary-color);
+    color: var(--primary-color);
+    font-weight: 700;
+}
+
+.date-pill-icon {
+    font-size: 1.1rem;
+}
+
+/* Timeline Cards Section */
+.milestones-section-header {
+    text-align: center;
+    margin-bottom: 35px;
+}
+
+.milestones-title {
+    font-size: 1.8rem;
+    color: var(--primary-color);
+    margin-bottom: 10px;
+}
+
+.milestones-subtitle {
+    color: var(--text-muted);
+    font-size: 1rem;
+}
+
+.milestones-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+    gap: 22px;
+    margin-bottom: 45px;
+}
+
+.milestone-card {
+    background: #ffffff;
+    border-radius: 14px;
+    padding: 26px 22px;
+    box-shadow: 0 6px 20px rgba(0, 0, 0, 0.04);
+    border: 1px solid #edf2f7;
+    border-top: 4px solid var(--primary-color);
+    display: flex;
+    flex-direction: column;
+    position: relative;
+    transition: transform 0.25s ease, box-shadow 0.25s ease;
+}
+
+.milestone-card:hover {
+    transform: translateY(-4px);
+    box-shadow: 0 12px 28px rgba(14, 136, 128, 0.12);
+}
+
+.milestone-top {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 14px;
+}
+
+.milestone-step-badge {
+    background: #e0f2f1;
+    color: var(--primary-color);
+    font-size: 0.75rem;
+    font-weight: 700;
+    text-transform: uppercase;
+    padding: 4px 10px;
+    border-radius: 6px;
+    letter-spacing: 0.5px;
+}
+
+.milestone-icon {
+    font-size: 1.5rem;
+}
+
+.milestone-card-date {
+    font-size: 1.25rem;
+    font-weight: 700;
+    color: var(--text-dark);
+    margin-bottom: 6px;
+    font-family: 'Outfit', sans-serif;
+}
+
+.milestone-card-title {
+    font-size: 1rem;
+    font-weight: 600;
+    color: var(--primary-color);
+    margin-bottom: 10px;
+}
+
+.milestone-card-desc {
+    font-size: 0.88rem;
+    color: var(--text-muted);
+    line-height: 1.5;
+    flex-grow: 1;
+}
+
+/* Notice / Reminder Card */
+.dates-notice-card {
+    background: #ffffff;
+    border-radius: 14px;
+    border-left: 5px solid var(--primary-color);
+    box-shadow: 0 6px 20px rgba(0, 0, 0, 0.04);
+    padding: 28px 32px;
+    margin-bottom: 40px;
+}
+
+.notice-title {
+    font-size: 1.2rem;
+    font-weight: 700;
+    color: var(--text-dark);
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    margin-bottom: 14px;
+}
+
+.notice-list {
+    list-style: none;
+    padding: 0;
+    margin: 0;
+}
+
+.notice-list li {
+    font-size: 0.95rem;
+    color: var(--text-muted);
+    line-height: 1.7;
+    position: relative;
+    padding-left: 24px;
+    margin-bottom: 10px;
+}
+
+.notice-list li:last-child {
+    margin-bottom: 0;
+}
+
+.notice-list li::before {
+    content: "✓";
+    position: absolute;
+    left: 0;
+    color: var(--primary-color);
+    font-weight: bold;
+}
+
+/* Action CTA Box */
+.dates-cta-card {
+    background: linear-gradient(135deg, #0e8880 0%, #09645e 100%);
+    border-radius: 16px;
+    padding: 40px 45px;
+    color: #ffffff;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 30px;
+    box-shadow: 0 10px 30px rgba(14, 136, 128, 0.25);
+}
+
+.cta-content h3 {
+    font-size: 1.6rem;
+    color: #ffffff;
+    margin-bottom: 8px;
+}
+
+.cta-content p {
+    color: rgba(255, 255, 255, 0.9);
+    font-size: 0.98rem;
+    line-height: 1.5;
+    margin: 0;
+}
+
+.cta-buttons {
+    display: flex;
+    gap: 14px;
+    flex-shrink: 0;
+}
+
+.cta-btn-white {
+    background-color: #ffffff;
+    color: var(--primary-color);
+    font-weight: 700;
+    padding: 12px 24px;
+    border-radius: 8px;
+    text-decoration: none;
+    transition: all 0.25s ease;
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.1);
+}
+
+.cta-btn-white:hover {
+    background-color: #f0fdf4;
+    transform: translateY(-2px);
+    box-shadow: 0 6px 14px rgba(0, 0, 0, 0.15);
+}
+
+.cta-btn-outline {
+    background: transparent;
+    color: #ffffff;
+    border: 1.5px solid rgba(255, 255, 255, 0.8);
+    font-weight: 600;
+    padding: 12px 24px;
+    border-radius: 8px;
+    text-decoration: none;
+    transition: all 0.25s ease;
+}
+
+.cta-btn-outline:hover {
+    background: rgba(255, 255, 255, 0.15);
+    border-color: #ffffff;
+    transform: translateY(-2px);
+}
+
+/* Responsive adjustments */
+@media (max-width: 900px) {
+    .dates-cta-card {
+        flex-direction: column;
+        text-align: center;
+        padding: 30px 25px;
+    }
+    .cta-buttons {
+        flex-wrap: wrap;
+        justify-content: center;
+    }
+    .dates-hero-title {
+        font-size: 2rem;
+    }
+}
+
+@media (max-width: 650px) {
+    .dates-table thead {
+        display: none;
+    }
+    .dates-table, .dates-table tbody, .dates-table tr, .dates-table td {
+        display: block;
+        width: 100%;
+    }
+    .dates-table tbody tr {
+        padding: 18px 20px;
+        border-bottom: 2px solid #edf2f7;
+    }
+    .dates-table tbody td {
+        padding: 6px 0;
+    }
+    .date-cell {
+        text-align: left;
+        margin-top: 10px;
+    }
+    .dates-card-header {
+        padding: 18px 20px;
+    }
+    .dates-notice-card {
+        padding: 22px 20px;
+    }
+}
